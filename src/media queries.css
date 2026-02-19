@@ -1,0 +1,86 @@
+@media (max-width: 41.875em) {
+  html {
+    font-size: 40.25%;
+  }
+}
+
+@media (max-width: 1030px) {
+  html {
+    font-size: 60%;
+  }
+}
+
+@media (max-width: 990px) {
+  html {
+    font-size: 56%;
+  }
+}
+
+@media (max-width: 925px) {
+  html {
+    font-size: 54%;
+  }
+}
+
+@media (max-width: 800px) {
+  html {
+    font-size: 50.25%;
+  }
+
+  .products-container {
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+  }
+
+  .pr-li:not(.active):hover,
+  .pr-li:not(.active):active {
+    padding: 1.4rem;
+  }
+}
+
+@media (max-width: 760px) {
+  html {
+    font-size: 44.25%;
+  }
+}
+
+@media (max-width: 650px) {
+  html {
+    font-size: 40%;
+  }
+}
+
+@media (max-width: 595px) {
+  html {
+    font-size: 38%;
+  }
+}
+
+@media (max-width: 565px) {
+  html {
+    font-size: 35%;
+  }
+}
+@media (max-width: 510px) {
+  html {
+    font-size: 34%;
+  }
+}
+
+@media (max-width: 482px) {
+  html {
+    font-size: 30%;
+  }
+}
+
+@media (max-width: 440px) {
+  html {
+    font-size: 28%;
+  }
+}
+
+@media (max-width: 410px) {
+  html {
+    font-size: 25%;
+  }
+}
